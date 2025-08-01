@@ -3,6 +3,8 @@ Papers and repos for multimodal chain-of-thought are essential tools for tacklin
 
 
 ## Papers
+- [**CoCoT**](https://arxiv.org/abs/2507.20409) - Cognitive Chain-of-Thought: Structured Multimodal Reasoning about Social Situations
+
 - [**MM-CoT**](https://arxiv.org/pdf/2303.08128.pdf) - Multimodal Chain-of-Thought Reasoning in Language Models [Rope](https://github.com/amazon-science/mm-cot)
 ![Star](https://img.shields.io/github/stars/amazon-science/mm-cot.svg?style=social&label=Star)
 
